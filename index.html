@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You 💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Music Control -->
+    <div class="music-control" id="musicControl">
+        <button id="playBtn">🎵 Play Music</button>
+    </div>
+    <audio id="bgMusic" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=lofi-study-112191.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Envelope Container -->
+    <div class="envelope-container" id="envelopeContainer">
+        <div class="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-pocket"></div>
+            <div class="heart-seal" id="heartSeal">💕</div>
+        </div>
+        <p class="click-hint">Click to open your letter</p>
+    </div>
+
+    <!-- Letter Content -->
+    <div class="letter-container" id="letterContainer">
+        <div class="letter-paper">
+            <div class="letter-header">
+                <h1 class="handwritten">My Dearest Love,</h1>
+                <div class="decorative-line"></div>
+            </div>
+
+            <div class="letter-body">
+                <p class="handwritten intro">
+                    From the moment you walked into my life, everything changed in the most beautiful way...
+                </p>
+
+                <!-- Journey Section -->
+                <section class="journey-section">
+                    <h2 class="section-title">✨ Our Journey ✨</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot">💫</div>
+                            <div class="timeline-content">
+                                <h3>When We Met</h3>
+                                <p>The beginning of our beautiful story</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot">🌟</div>
+                            <div class="timeline-content">
+                                <h3>First Date</h3>
+                                <p>The night that made my heart skip a beat</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot">💖</div>
+                            <div class="timeline-content">
+                                <h3>Falling in Love</h3>
+                                <p>Every moment became precious</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot">🌈</div>
+                            <div class="timeline-content">
+                                <h3>Today & Beyond</h3>
+                                <p>Building our future together</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Memories Section -->
+                <section class="memories-section">
+                    <h2 class="section-title">📸 Cherished Memories</h2>
+                    <div class="photo-grid">
+                        <div class="photo-frame">
+                            <div class="photo-placeholder">💕</div>
+                            <p class="photo-caption">Our First Smile</p>
+                        </div>
+                        <div class="photo-frame">
+                            <div class="photo-placeholder">🌹</div>
+                            <p class="photo-caption">Special Moments</p>
+                        </div>
+                        <div class="photo-frame">
+                            <div class="photo-placeholder">⭐</div>
+                            <p class="photo-caption">Forever Together</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Things I Like About You -->
+                <section class="likes-section">
+                    <h2 class="section-title">💝 What I Love About You</h2>
+                    <div class="hearts-container">
+                        <div class="heart-item float-animation">Your Beautiful Smile 😊</div>
+                        <div class="heart-item float-animation delay-1">Your Kind Heart 💗</div>
+                        <div class="heart-item float-animation delay-2">Your Laugh 🎶</div>
+                        <div class="heart-item float-animation delay-3">The Way You Care 🤗</div>
+                        <div class="heart-item float-animation delay-4">Everything About You 💕</div>
+                    </div>
+                </section>
+
+                <!-- Special Moments -->
+                <section class="moments-section">
+                    <h2 class="section-title">🌙 Magical Moments</h2>
+                    <div class="moment-cards">
+                        <div class="moment-card">
+                            <div class="moment-icon">☕</div>
+                            <p>Morning conversations</p>
+                        </div>
+                        <div class="moment-card">
+                            <div class="moment-icon">🌅</div>
+                            <p>Sunset walks together</p>
+                        </div>
+                        <div class="moment-card">
+                            <div class="moment-icon">🎬</div>
+                            <p>Movie nights at home</p>
+                        </div>
+                        <div class="moment-card">
+                            <div class="moment-icon">💃</div>
+                            <p>Dancing in the kitchen</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Long Paragraph -->
+                <section class="message-section">
+                    <div class="decorative-border">
+                        <p class="long-message">
+                            My love, every day with you feels like a beautiful dream I never want to wake up from. 
+                            Your presence in my life has brought colors I never knew existed, joy I never thought possible, 
+                            and a love so pure and deep that it fills every corner of my heart. When I think about our future, 
+                            I see endless possibilities, countless adventures, and a lifetime of moments worth cherishing. 
+                            You are my best friend, my confidant, my partner in crime, and the one person who truly understands 
+                            me. Thank you for being you, for choosing me every day, and for making this journey called life 
+                            so incredibly special. I promise to love you, support you, and stand by you through everything. 
+                            You are my today and all of my tomorrows. Forever yours.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Gift Box -->
+                <section class="gift-section">
+                    <h2 class="section-title">🎁 A Little Gift For You</h2>
+                    <div class="gift-box" id="giftBox">
+                        <div class="gift-lid"></div>
+                        <div class="gift-body"></div>
+                        <div class="gift-ribbon"></div>
+                        <p class="gift-hint">Click to open!</p>
+                    </div>
+                    <div class="gift-message" id="giftMessage">
+                        <p>💝 My heart is yours, forever and always! 💝</p>
+                        <p class="small-text">You mean everything to me</p>
+                    </div>
+                </section>
+
+                <div class="letter-footer">
+                    <p class="handwritten signature">With all my love,</p>
+                    <p class="handwritten name">Yours Forever 💕</p>
+                    <div class="kiss-mark">💋</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating elements -->
+        <div class="floating-hearts" id="floatingHearts"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
